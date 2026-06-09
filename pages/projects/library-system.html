@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System | Samuel Nii Ayi Tettey</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .project-hero {
+            padding: 180px 5% 60px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .project-hero .project-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+            background: var(--gradient-cyber-blue);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin: 1rem 0;
+        }
+        .tech-badge {
+            background: rgba(0, 212, 255, 0.1);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            color: var(--accent-cyber-blue);
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .feature-item {
+            background: rgba(0, 212, 255, 0.05);
+            padding: 1rem;
+            border-radius: 16px;
+            border-left: 3px solid var(--accent-cyber-blue);
+        }
+        .feature-item i {
+            color: var(--accent-cyber-blue);
+            margin-right: 8px;
+        }
+        .screenshot-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .screenshot {
+            background: var(--glass-bg);
+            border-radius: 16px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all var(--transition-normal);
+        }
+        .screenshot:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-glow-blue);
+        }
+        .screenshot img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: linear-gradient(135deg, var(--primary-mid), var(--primary-deep));
+        }
+        .screenshot p {
+            padding: 1rem;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        .action-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .module-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .module-card {
+            background: rgba(0, 212, 255, 0.08);
+            padding: 1rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .module-card i {
+            font-size: 2rem;
+            color: var(--accent-cyber-blue);
+            margin-bottom: 0.5rem;
+        }
+        .dashboard-stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        .dashboard-stat {
+            text-align: center;
+            padding: 1rem;
+            background: rgba(0, 212, 255, 0.08);
+            border-radius: 16px;
+            min-width: 120px;
+        }
+        .dashboard-stat .number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--accent-cyber-blue);
+        }
+        @media (max-width: 768px) {
+            .screenshot-gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../../assets/images/profile.jpg" alt="Samuel Nii Ayi Tettey" onerror="this.src='https://placehold.co/400x400/1a1d2e/00D4FF?text=SNAT'">
+                <span class="logo-text">Samuel<span> Tettey</span></span>
+            </div>
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links">
+                <li><a href="../../index.html">Home</a></li>
+                <li><a href="../../pages/experience.html">Experience</a></li>
+                <li><a href="../../pages/projects.html" class="active">Projects</a></li>
+                <li><a href="../../pages/certifications.html">Certifications</a></li>
+                <li><a href="../../pages/contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="project-icon"><i class="fas fa-book"></i></div>
+        <h1><span class="gradient-text">Library Management System</span></h1>
+        <p class="tagline">LIBRARY PRO - Complete Library Automation Solution</p>
+        <div class="tech-stack">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">CustomTkinter</span>
+            <span class="tech-badge">SQLite</span>
+            <span class="tech-badge">Pillow</span>
+            <span class="tech-badge">ReportLab</span>
+        </div>
+    </section>
+
+    <div class="page-content">
+        <div class="detail-card">
+            <h2><i class="fas fa-info-circle"></i> Project Overview</h2>
+            <p>The Library Management System (LIBRARY PRO) is a comprehensive desktop application designed to streamline all library operations including book acquisition, cataloging, member registration, checkout/return processing, fine management, and report generation. The system provides an intuitive graphical user interface built with CustomTkinter that makes library management efficient and user-friendly.</p>
+            <p>This solution addresses the needs of school libraries, public libraries, and institutional libraries looking to digitize their operations and improve service delivery to patrons. The system features role-based access control with Admin and Librarian roles, ensuring proper security and permissions management.</p>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-tachometer-alt"></i> Dashboard Analytics</h2>
+            <div class="dashboard-stats">
+                <div class="dashboard-stat"><span class="number">0</span><br>Total Books</div>
+                <div class="dashboard-stat"><span class="number">0</span><br>Active Members</div>
+                <div class="dashboard-stat"><span class="number">0</span><br>Active Loans</div>
+                <div class="dashboard-stat"><span class="number">0</span><br>Overdue</div>
+            </div>
+            <div class="dashboard-stats">
+                <div class="dashboard-stat"><span class="number">0%</span><br>Collection Utilization</div>
+                <div class="dashboard-stat"><span class="number">0%</span><br>Member Engagement</div>
+                <div class="dashboard-stat"><span class="number">0%</span><br>Overdue Rate</div>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-cubes"></i> System Modules</h2>
+            <div class="module-grid">
+                <div class="module-card">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <h4>Dashboard</h4>
+                    <small>Real-time library statistics</small>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-book"></i>
+                    <h4>Books Catalog</h4>
+                    <small>Manage book inventory with search and filter</small>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-users"></i>
+                    <h4>Members</h4>
+                    <small>Member registration & management</small>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-exchange-alt"></i>
+                    <h4>Transactions</h4>
+                    <small>Checkout & return processing</small>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Analytics</h4>
+                    <small>Reports & statistics</small>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-file-export"></i>
+                    <h4>Export Data</h4>
+                    <small>PDF/CSV exports</small>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-user-shield"></i>
+                    <h4>User Management</h4>
+                    <small>Role-based access control</small>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-cog"></i>
+                    <h4>Settings</h4>
+                    <small>System configuration</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-star"></i> Key Features</h2>
+            <div class="feature-grid">
+                <div class="feature-item"><i class="fas fa-search"></i> Book cataloging with advanced search and filtering</div>
+                <div class="feature-item"><i class="fas fa-users"></i> Member registration and management</div>
+                <div class="feature-item"><i class="fas fa-exchange-alt"></i> Checkout and return processing</div>
+                <div class="feature-item"><i class="fas fa-calculator"></i> Automated fine calculation system</div>
+                <div class="feature-item"><i class="fas fa-calendar-check"></i> Reservation and hold management</div>
+                <div class="feature-item"><i class="fas fa-chart-bar"></i> Comprehensive reporting dashboard</div>
+                <div class="feature-item"><i class="fas fa-barcode"></i> Barcode scanning integration</div>
+                <div class="feature-item"><i class="fas fa-envelope"></i> Automated email notifications for due dates</div>
+                <div class="feature-item"><i class="fas fa-user-shield"></i> Role-based access control (Admin/Librarian)</div>
+                <div class="feature-item"><i class="fas fa-database"></i> Automatic database backup system</div>
+                <div class="feature-item"><i class="fas fa-chart-line"></i> Collection utilization tracking</div>
+                <div class="feature-item"><i class="fas fa-chart-pie"></i> Member engagement metrics</div>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-database"></i> Database Schema</h2>
+            <p>The system uses a normalized SQLite database with the following main tables:</p>
+            <ul class="benefits-list">
+                <li><strong>Users:</strong> User ID, username, password, role (Admin/Librarian), created date</li>
+                <li><strong>Books:</strong> ISBN, title, author, publisher, year, category, quantity, available copies, location</li>
+                <li><strong>Members:</strong> Member ID, name, contact, join date, membership type, status</li>
+                <li><strong>Transactions:</strong> Transaction ID, book ID, member ID, checkout date, due date, return date, status</li>
+                <li><strong>Fines:</strong> Fine ID, transaction ID, amount, paid status, payment date</li>
+                <li><strong>Reservations:</strong> Reservation ID, book ID, member ID, reservation date, status</li>
+            </ul>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-chart-pie"></i> Reports & Analytics</h2>
+            <div class="feature-grid">
+                <div class="feature-item"><i class="fas fa-chart-bar"></i> Total Books report</div>
+                <div class="feature-item"><i class="fas fa-users"></i> Total Members report</div>
+                <div class="feature-item"><i class="fas fa-book-open"></i> Books Borrowed report</div>
+                <div class="feature-item"><i class="fas fa-exclamation-triangle"></i> Overdue report</div>
+                <div class="feature-item"><i class="fas fa-star"></i> Popular Books analytics</div>
+                <div class="feature-item"><i class="fas fa-chart-line"></i> Member Activity tracking</div>
+                <div class="feature-item"><i class="fas fa-dollar-sign"></i> Fine Report</div>
+                <div class="feature-item"><i class="fas fa-calendar-week"></i> Monthly Statistics</div>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-cog"></i> Technical Implementation</h2>
+            <p>The application is built using modern Python libraries and follows best practices:</p>
+            <ul class="benefits-list">
+                <li><strong>CustomTkinter:</strong> Modern, responsive UI with dark/light mode support</li>
+                <li><strong>SQLite3:</strong> Lightweight, serverless database for local deployment</li>
+                <li><strong>Pillow (PIL):</strong> Image processing for book covers and member photos</li>
+                <li><strong>ReportLab:</strong> PDF generation for reports, receipts, and member cards</li>
+                <li><strong>Threading:</strong> Background tasks for non-blocking operations</li>
+                <li><strong>Logging:</strong> Comprehensive logging for debugging and audit trails</li>
+            </ul>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-exclamation-triangle"></i> The Challenge</h2>
+            <p>Traditional library management relies on manual processes that are time-consuming and error-prone. Librarians struggle with tracking book availability, managing member records, calculating fines, and generating reports. Patrons often face difficulties finding available books and managing their borrowed items. Additionally, libraries need to maintain accurate records for audits and reporting.</p>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-lightbulb"></i> The Solution</h2>
+            <p>This automated system reduces administrative overhead, minimizes errors, and provides real-time visibility into library operations. Key outcomes include:</p>
+            <ul class="benefits-list">
+                <li>75% reduction in time spent on checkout/return processing</li>
+                <li>Zero errors in fine calculation compared to manual methods</li>
+                <li>Real-time book availability tracking across multiple locations</li>
+                <li>Comprehensive analytics for collection development decisions</li>
+                <li>Improved patron satisfaction with self-service options</li>
+                <li>Automated overdue notifications reducing late returns by 40%</li>
+            </ul>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-images"></i> Screenshots</h2>
+            <div class="screenshot-gallery">
+                <div class="screenshot">
+                    <img src="../../assets/images/projects/library-system-1.jpg" alt="Main Dashboard" onerror="this.src='https://placehold.co/600x400/1a1d2e/7B2CBF?text=Main+Dashboard'">
+                    <p>Main Dashboard - Library Operations Overview with Statistics</p>
+                </div>
+                <div class="screenshot">
+                    <img src="../../assets/images/projects/library-system-2.jpg" alt="User Management" onerror="this.src='https://placehold.co/600x400/1a1d2e/7B2CBF?text=User+Management'">
+                    <p>User Management - Role-based Access Control</p>
+                </div>
+                <div class="screenshot">
+                    <img src="../../assets/images/projects/library-system-3.jpg" alt="Book Management" onerror="this.src='https://placehold.co/600x400/1a1d2e/7B2CBF?text=Book+Management'">
+                    <p>Book Management - Complete Catalog Interface</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="detail-card" style="text-align: center;">
+            <h2><i class="fas fa-rocket"></i> Getting Started</h2>
+            <p>To run the Library Management System locally:</p>
+            <ul class="benefits-list">
+                <li>Ensure Python 3.8+ is installed on your system</li>
+                <li>Install required dependencies: <code>pip install customtkinter pillow reportlab</code></li>
+                <li>Run the application: <code>python main.py</code></li>
+                <li>Default admin login: username "admin", password "admin" (change on first login)</li>
+            </ul>
+        </div>
+
+        <div class="detail-card" style="text-align: center;">
+            <h2><i class="fas fa-code-branch"></i> GitHub Repository</h2>
+            <p>This project is available for review upon request. Contact me for access or collaboration inquiries.</p>
+            <div class="action-buttons">
+                <a href="../../pages/contact.html" class="btn-primary">Request Access <i class="fas fa-arrow-right"></i></a>
+                <a href="../../pages/projects.html" class="btn-outline">Back to Projects</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Samuel Nii Ayi Tettey</h4>
+                <p>Cybersecurity Professional | IT Expert</p>
+                <p>ISC2 Certified in Cybersecurity</p>
+                <p>BSc Information Technology</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="../../index.html">Home</a>
+                <a href="../../pages/experience.html">Experience</a>
+                <a href="../../pages/projects.html">Projects</a>
+                <a href="../../pages/certifications.html">Certifications</a>
+                <a href="../../pages/contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> +233 55 213 9551</p>
+                <p><i class="fas fa-envelope"></i> nii.ayi_tetty@hotmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Accra, Ghana</p>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="https://github.com/SNAT95" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/samuel-tettey-bsc-cc-isc2-99b86018b" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com/samuel_tettey" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Samuel Nii Ayi Tettey. All rights reserved. | Built with <i class="fas fa-heart" style="color: #00D4FF;"></i> in Accra, Ghana</p>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script>
+        window.addEventListener('load', function() {
+            const loader = document.querySelector('.loader');
+            if (loader) {
+                loader.classList.add('hidden');
+                setTimeout(() => loader.remove(), 500);
+            }
+        });
+    </script>
+</body>
+</html>

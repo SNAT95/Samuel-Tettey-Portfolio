@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications | Samuel Nii Ayi Tettey | ISC2 Certified</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .cert-detail-card {
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: all var(--transition-normal);
+        }
+        .cert-detail-card:hover {
+            transform: translateX(5px);
+            border-color: rgba(0, 212, 255, 0.3);
+        }
+        .cert-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+        .cert-icon {
+            font-size: 2.5rem;
+            background: var(--gradient-cyber-blue);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .cert-header h3 {
+            font-size: 1.3rem;
+            margin: 0;
+        }
+        .issuer {
+            color: var(--accent-cyber-green);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+        .cert-date {
+            color: var(--text-tertiary);
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+        .credential-id {
+            background: rgba(0, 212, 255, 0.1);
+            padding: 4px 12px;
+            border-radius: 20px;
+            display: inline-block;
+            font-size: 0.8rem;
+            font-family: monospace;
+            margin-top: 1rem;
+        }
+        .verify-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 1rem;
+            margin-left: 1rem;
+            color: var(--accent-cyber-blue);
+            text-decoration: none;
+            transition: all var(--transition-fast);
+        }
+        .verify-btn:hover {
+            gap: 12px;
+            color: var(--accent-cyber-green);
+        }
+        .skills-learned {
+            margin-top: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        .skill-badge {
+            background: rgba(0, 212, 255, 0.1);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            color: var(--accent-cyber-blue);
+        }
+    </style>
+</head>
+<body>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../assets/images/profile.jpg" alt="Samuel Nii Ayi Tettey" onerror="this.src='https://placehold.co/400x400/1a1d2e/00D4FF?text=SNAT'">
+                <span class="logo-text">Samuel<span> Tettey</span></span>
+            </div>
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="certifications.html" class="active">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <h1>Professional <span class="gradient-text">Certifications</span></h1>
+        <p class="tagline">Validated Expertise in Cybersecurity and IT</p>
+    </section>
+
+    <div class="page-content">
+        <div class="cert-detail-card">
+            <div class="cert-header">
+                <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Certified in Cybersecurity (CC)</h3>
+            </div>
+            <div class="issuer">ISC2 - International Information System Security Certification Consortium</div>
+            <div class="cert-date">Certified Since: January 2025 | Valid Until: October 2028</div>
+            <p>The ISC2 Certified in Cybersecurity (CC) certification validates foundational knowledge of cybersecurity principles, including security concepts, risk management, access controls, and incident response. This certification demonstrates commitment to the field and adherence to the ISC2 Code of Ethics.</p>
+            <p><strong>Examination Domains Covered:</strong></p>
+            <ul class="benefits-list">
+                <li>Security Principles (26%) - Confidentiality, Integrity, Availability, Non-repudiation</li>
+                <li>Incident Response, Business Continuity, and Disaster Recovery (22%)</li>
+                <li>Access Control Concepts (22%) - Authentication, Authorization, Accounting</li>
+                <li>Network Security (24%) - OSI Model, TCP/IP, Firewalls, IDS/IPS</li>
+                <li>Security Operations (6%) - Monitoring, Logging, Reporting</li>
+            </ul>
+            <div class="skills-learned">
+                <span class="skill-badge">Risk Assessment</span>
+                <span class="skill-badge">Incident Response</span>
+                <span class="skill-badge">Access Control</span>
+                <span class="skill-badge">Network Security</span>
+                <span class="skill-badge">Security Governance</span>
+            </div>
+            <div class="credential-id">Credential ID: 2056005</div>
+            <a href="#" class="verify-btn"><i class="fas fa-check-circle"></i> Verify Credential</a>
+        </div>
+
+        <div class="cert-detail-card">
+            <div class="cert-header">
+                <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
+                <h3>Diploma in Software Engineering</h3>
+            </div>
+            <div class="issuer">IPMC Ghana - Institute of Professional Management and Consultancy</div>
+            <div class="cert-date">Completed: June 2016</div>
+            <p>Comprehensive software engineering program covering programming fundamentals, database design, web development, and software development lifecycle methodologies. The program emphasized practical application through hands-on projects.</p>
+            <p><strong>Key Coursework:</strong></p>
+            <ul class="benefits-list">
+                <li>Programming Fundamentals (Python, Java, C++)</li>
+                <li>Web Development (HTML, CSS, JavaScript, PHP)</li>
+                <li>Database Design and Management (MySQL, PostgreSQL)</li>
+                <li>Object-Oriented Programming and Design Patterns</li>
+                <li>Software Testing and Quality Assurance</li>
+                <li>Project Management Methodologies (Agile, Waterfall)</li>
+            </ul>
+            <div class="skills-learned">
+                <span class="skill-badge">Python</span>
+                <span class="skill-badge">Java</span>
+                <span class="skill-badge">JavaScript</span>
+                <span class="skill-badge">SQL</span>
+                <span class="skill-badge">PHP</span>
+                <span class="skill-badge">HTML/CSS</span>
+            </div>
+        </div>
+
+        <div class="cert-detail-card">
+            <div class="cert-header">
+                <div class="cert-icon"><i class="fas fa-university"></i></div>
+                <h3>BSc Information Technology</h3>
+            </div>
+            <div class="issuer">Shiv India Institute of Management and Technology (SIIMT) - UCC Affiliate</div>
+            <div class="cert-date">Expected Graduation: May 2026</div>
+            <p>Bachelor's degree program focused on information technology principles, systems analysis, networking, database management, and emerging technologies. Currently maintaining a strong academic standing while gaining practical industry experience.</p>
+            <p><strong>Current Coursework:</strong></p>
+            <ul class="benefits-list">
+                <li>Network Security and Cryptography</li>
+                <li>Advanced Database Management Systems</li>
+                <li>Systems Analysis and Design</li>
+                <li>Cloud Computing and Virtualization</li>
+                <li>IT Project Management</li>
+                <li>Emerging Technologies (AI, IoT, Blockchain)</li>
+            </ul>
+            <div class="skills-learned">
+                <span class="skill-badge">Network Security</span>
+                <span class="skill-badge">Database Design</span>
+                <span class="skill-badge">Cloud Computing</span>
+                <span class="skill-badge">Project Management</span>
+                <span class="skill-badge">Systems Analysis</span>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-chart-line"></i> Continuing Education</h2>
+            <ul class="benefits-list">
+                <li><strong>ISC2 Continuing Professional Education (CPE):</strong> Actively earning CPE credits through webinars, conferences, and self-study</li>
+                <li><strong>Upcoming Certification:</strong> Planning to pursue CompTIA Security+ in 2025</li>
+                <li><strong>Aspiring Certification:</strong> Certified Ethical Hacker (CEH) planned for 2026</li>
+                <li><strong>Long-term Goal:</strong> CISSP certification upon meeting experience requirements</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="cta-section">
+        <div class="cta-glow"></div>
+        <h2>Want to <span class="gradient-text">Discuss</span> a Project?</h2>
+        <p>I'm available for cybersecurity consulting, software development, and IT operations roles.</p>
+        <div class="cta-buttons">
+            <a href="contact.html" class="btn-primary">Contact Me <i class="fas fa-arrow-right"></i></a>
+            <a href="projects.html" class="btn-outline">View My Projects</a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Samuel Nii Ayi Tettey</h4>
+                <p>Cybersecurity Professional | IT Expert</p>
+                <p>ISC2 Certified in Cybersecurity</p>
+                <p>BSc Information Technology</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="../index.html">Home</a>
+                <a href="experience.html">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="certifications.html">Certifications</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> +233 55 213 9551</p>
+                <p><i class="fas fa-envelope"></i> nii.ayi_tetty@hotmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Accra, Ghana</p>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="https://github.com/SNAT95" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/samuel-tettey-bsc-cc-isc2-99b86018b" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com/samuel_tettey" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Samuel Nii Ayi Tettey. All rights reserved. | Built with <i class="fas fa-heart" style="color: #00D4FF;"></i> in Accra, Ghana</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        window.addEventListener('load', function() {
+            const loader = document.querySelector('.loader');
+            if (loader) {
+                loader.classList.add('hidden');
+                setTimeout(() => loader.remove(), 500);
+            }
+        });
+    </script>
+</body>
+</html>

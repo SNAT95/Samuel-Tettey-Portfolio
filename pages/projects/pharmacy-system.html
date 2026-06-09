@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmacy Management System | Samuel Nii Ayi Tettey</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .project-hero {
+            padding: 180px 5% 60px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .project-hero .project-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+            background: var(--gradient-cyber-blue);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin: 1rem 0;
+        }
+        .tech-badge {
+            background: rgba(0, 212, 255, 0.1);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            color: var(--accent-cyber-blue);
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .feature-item {
+            background: rgba(0, 212, 255, 0.05);
+            padding: 1rem;
+            border-radius: 16px;
+            border-left: 3px solid var(--accent-cyber-blue);
+        }
+        .feature-item i {
+            color: var(--accent-cyber-blue);
+            margin-right: 8px;
+        }
+        .screenshot-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .screenshot {
+            background: var(--glass-bg);
+            border-radius: 16px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all var(--transition-normal);
+        }
+        .screenshot:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-glow-blue);
+        }
+        .screenshot img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: linear-gradient(135deg, var(--primary-mid), var(--primary-deep));
+        }
+        .screenshot p {
+            padding: 1rem;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        .action-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .compliance-badge {
+            display: inline-block;
+            background: rgba(0, 245, 147, 0.2);
+            border: 1px solid var(--accent-cyber-green);
+            padding: 10px 20px;
+            border-radius: 40px;
+            font-size: 1rem;
+            color: var(--accent-cyber-green);
+            margin: 1rem 0;
+        }
+        .dashboard-stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        .dashboard-stat {
+            text-align: center;
+            padding: 1rem;
+            background: rgba(0, 212, 255, 0.08);
+            border-radius: 16px;
+            min-width: 140px;
+        }
+        .dashboard-stat .number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--accent-cyber-blue);
+        }
+        @media (max-width: 768px) {
+            .screenshot-gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../../assets/images/profile.jpg" alt="Samuel Nii Ayi Tettey" onerror="this.src='https://placehold.co/400x400/1a1d2e/00D4FF?text=SNAT'">
+                <span class="logo-text">Samuel<span> Tettey</span></span>
+            </div>
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links">
+                <li><a href="../../index.html">Home</a></li>
+                <li><a href="../../pages/experience.html">Experience</a></li>
+                <li><a href="../../pages/projects.html" class="active">Projects</a></li>
+                <li><a href="../../pages/certifications.html">Certifications</a></li>
+                <li><a href="../../pages/contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="project-icon"><i class="fas fa-pills"></i></div>
+        <h1><span class="gradient-text">Pharmacy Management System</span></h1>
+        <p class="tagline">PharmaVista - Comprehensive Pharmacy Inventory & Sales Management</p>
+        <div class="compliance-badge">
+            <i class="fas fa-clipboard-list"></i> FDA Compliance Ready | Trial Active
+        </div>
+        <div class="tech-stack">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Tkinter</span>
+            <span class="tech-badge">MySQL</span>
+            <span class="tech-badge">ReportLab</span>
+            <span class="tech-badge">Pillow</span>
+        </div>
+    </section>
+
+    <div class="page-content">
+        <div class="detail-card">
+            <h2><i class="fas fa-info-circle"></i> Project Overview</h2>
+            <p>The Pharmacy Management System (PharmaVista) is a robust desktop application designed to handle all aspects of pharmacy operations including inventory management, prescription fulfillment, sales processing, customer management, and regulatory compliance reporting. The system helps pharmacies maintain accurate stock levels, track expiration dates, and ensure compliance with pharmaceutical regulations.</p>
+            <p>This solution is ideal for retail pharmacies, hospital pharmacies, and pharmaceutical distributors looking to digitize and optimize their operations. The system features role-based access control with Admin and Cashier roles, ensuring proper security and permissions management.</p>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-tachometer-alt"></i> Executive Dashboard</h2>
+            <div class="dashboard-stats">
+                <div class="dashboard-stat"><span class="number">0</span><br>Total Medicines</div>
+                <div class="dashboard-stat"><span class="number">0</span><br>Total Sales</div>
+                <div class="dashboard-stat"><span class="number">0</span><br>Suppliers</div>
+            </div>
+            <div class="dashboard-stats">
+                <div class="dashboard-stat"><span class="number">0</span><br>Low Stock Alerts</div>
+                <div class="dashboard-stat"><span class="number">0</span><br>Near Expiry Items</div>
+                <div class="dashboard-stat"><span class="number">0</span><br>Expired Stock</div>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-cubes"></i> Core Modules</h2>
+            <div class="feature-grid">
+                <div class="feature-item"><i class="fas fa-chart-line"></i> Sales Management with real-time tracking</div>
+                <div class="feature-item"><i class="fas fa-boxes"></i> Inventory Management with stock alerts</div>
+                <div class="feature-item"><i class="fas fa-truck"></i> Suppliers Management with order tracking</div>
+                <div class="feature-item"><i class="fas fa-users"></i> User Management with role-based access</div>
+                <div class="feature-item"><i class="fas fa-chart-pie"></i> Reports & Analytics dashboard</div>
+                <div class="feature-item"><i class="fas fa-user-circle"></i> Profile & Settings configuration</div>
+                <div class="feature-item"><i class="fas fa-dollar-sign"></i> Financial Management with profit tracking</div>
+                <div class="feature-item"><i class="fas fa-history"></i> Audit Log for compliance tracking</div>
+                <div class="feature-item"><i class="fas fa-key"></i> License Management with trial tracking</div>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-star"></i> Key Features</h2>
+            <div class="feature-grid">
+                <div class="feature-item"><i class="fas fa-boxes"></i> Medicine inventory with stock level alerts</div>
+                <div class="feature-item"><i class="fas fa-calendar-times"></i> Expiry date tracking and notifications</div>
+                <div class="feature-item"><i class="fas fa-prescription-bottle"></i> Prescription management and history</div>
+                <div class="feature-item"><i class="fas fa-shopping-cart"></i> Point of sale with receipt generation</div>
+                <div class="feature-item"><i class="fas fa-truck"></i> Supplier and purchase order management</div>
+                <div class="feature-item"><i class="fas fa-chart-line"></i> Sales and profit reporting</div>
+                <div class="feature-item"><i class="fas fa-barcode"></i> Batch and lot number tracking</div>
+                <div class="feature-item"><i class="fas fa-chart-pie"></i> Real-time inventory valuation</div>
+                <div class="feature-item"><i class="fas fa-file-invoice"></i> GST/Tax calculation and invoicing</div>
+                <div class="feature-item"><i class="fas fa-chart-simple"></i> Expiry date forecasting dashboard</div>
+                <div class="feature-item"><i class="fas fa-chart-line"></i> Sales revenue trend charts</div>
+                <div class="feature-item"><i class="fas fa-chart-pie"></i> Sales distribution by user</div>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-chart-line"></i> Financial Analytics</h2>
+            <div class="feature-grid">
+                <div class="feature-item"><i class="fas fa-dollar-sign"></i> Total Revenue tracking</div>
+                <div class="feature-item"><i class="fas fa-chart-line"></i> Gross Profit calculation</div>
+                <div class="feature-item"><i class="fas fa-chart-simple"></i> Net Profit analysis</div>
+                <div class="feature-item"><i class="fas fa-shopping-cart"></i> Cost of Goods Sold</div>
+                <div class="feature-item"><i class="fas fa-wallet"></i> Opening Balance tracking</div>
+                <div class="feature-item"><i class="fas fa-wallet"></i> Closing Balance tracking</div>
+                <div class="feature-item"><i class="fas fa-receipt"></i> Total Expenses management</div>
+                <div class="feature-item"><i class="fas fa-boxes"></i> Inventory Cost valuation</div>
+                <div class="feature-item"><i class="fas fa-chart-line"></i> Daily Balance Trend charts</div>
+                <div class="feature-item"><i class="fas fa-percent"></i> Profit Margin calculation</div>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-database"></i> Database Schema</h2>
+            <p>The system uses a normalized MySQL database with the following main tables:</p>
+            <ul class="benefits-list">
+                <li><strong>Products:</strong> Product ID, name, category, manufacturer, batch number, expiry date, quantity, price, GST</li>
+                <li><strong>Suppliers:</strong> Supplier ID, name, contact, address, payment terms, GST number</li>
+                <li><strong>Purchase Orders:</strong> PO ID, supplier ID, order date, products, quantities, total cost, invoice number</li>
+                <li><strong>Sales:</strong> Sale ID, customer ID (optional), products sold, quantities, total price, sale date, GST collected</li>
+                <li><strong>Prescriptions:</strong> Prescription ID, doctor name, patient name, medicines prescribed, issue date, refills</li>
+                <li><strong>Customers:</strong> Customer ID, name, contact, prescription history, purchase history, DOB</li>
+                <li><strong>Users:</strong> User ID, username, password, role (Admin/Cashier), module access</li>
+            </ul>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-shield-alt"></i> Compliance & Security Features</h2>
+            <ul class="benefits-list">
+                <li><strong>Audit Logs:</strong> Complete tracking of all inventory changes, sales, and user actions</li>
+                <li><strong>User Authentication:</strong> Role-based access control with password policies</li>
+                <li><strong>Data Encryption:</strong> Sensitive customer information is encrypted at rest</li>
+                <li><strong>Backup System:</strong> Automated database backups with retention policies</li>
+                <li><strong>Regulatory Reporting:</strong> Generate reports for FDA/narcotics compliance</li>
+                <li><strong>License Management:</strong> Trial period tracking and license activation</li>
+                <li><strong>Module Access Control:</strong> 9 core modules with role-based permissions</li>
+            </ul>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-exclamation-triangle"></i> The Challenge</h2>
+            <p>Pharmacies need to track thousands of products with different batch numbers, expiry dates, and regulatory requirements while maintaining accurate inventory. Manual tracking leads to expired medications, stockouts, overstocking, and compliance issues. Pharmacists spend excessive time on administrative tasks instead of patient care.</p>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-lightbulb"></i> The Solution</h2>
+            <p>This system provides real-time inventory visibility, expiry alerts to prevent dispensing expired medications, and comprehensive audit trails for regulatory compliance. Key outcomes include:</p>
+            <ul class="benefits-list">
+                <li>Zero expired medication dispensing since implementation</li>
+                <li>40% reduction in inventory carrying costs through optimal stock levels</li>
+                <li>50% faster checkout and prescription fulfillment</li>
+                <li>Complete audit trail for regulatory inspections</li>
+                <li>Real-time profit analysis by product category</li>
+                <li>Automated reorder alerts preventing stockouts of essential medications</li>
+            </ul>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-images"></i> Screenshots</h2>
+            <div class="screenshot-gallery">
+                <div class="screenshot">
+                    <img src="../../assets/images/projects/pharmacy-system-1.jpg" alt="Executive Dashboard" onerror="this.src='https://placehold.co/600x400/1a1d2e/FF6D00?text=Executive+Dashboard'">
+                    <p>Executive Dashboard - Real-time Analytics and Alerts</p>
+                </div>
+                <div class="screenshot">
+                    <img src="../../assets/images/projects/pharmacy-system-2.jpg" alt="User Management" onerror="this.src='https://placehold.co/600x400/1a1d2e/FF6D00?text=User+Management'">
+                    <p>User Management - Role-based Access Control</p>
+                </div>
+                <div class="screenshot">
+                    <img src="../../assets/images/projects/pharmacy-system-3.jpg" alt="Financial Analytics" onerror="this.src='https://placehold.co/600x400/1a1d2e/FF6D00?text=Financial+Analytics'">
+                    <p>Financial Analytics Dashboard - Profit and Revenue Tracking</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="detail-card" style="text-align: center;">
+            <h2><i class="fas fa-rocket"></i> Getting Started</h2>
+            <p>To run the Pharmacy Management System locally:</p>
+            <ul class="benefits-list">
+                <li>Ensure Python 3.8+ and MySQL are installed</li>
+                <li>Install required dependencies: <code>pip install mysql-connector-python pillow reportlab</code></li>
+                <li>Create MySQL database and update connection settings</li>
+                <li>Run the application: <code>python main.py</code></li>
+                <li>Default admin login: username "admin", password "admin"</li>
+            </ul>
+        </div>
+
+        <div class="detail-card" style="text-align: center;">
+            <h2><i class="fas fa-code-branch"></i> GitHub Repository</h2>
+            <p>This project is available for review upon request. Contact me for access or collaboration inquiries.</p>
+            <div class="action-buttons">
+                <a href="../../pages/contact.html" class="btn-primary">Request Access <i class="fas fa-arrow-right"></i></a>
+                <a href="../../pages/projects.html" class="btn-outline">Back to Projects</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Samuel Nii Ayi Tettey</h4>
+                <p>Cybersecurity Professional | IT Expert</p>
+                <p>ISC2 Certified in Cybersecurity</p>
+                <p>BSc Information Technology</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="../../index.html">Home</a>
+                <a href="../../pages/experience.html">Experience</a>
+                <a href="../../pages/projects.html">Projects</a>
+                <a href="../../pages/certifications.html">Certifications</a>
+                <a href="../../pages/contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> +233 55 213 9551</p>
+                <p><i class="fas fa-envelope"></i> nii.ayi_tetty@hotmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Accra, Ghana</p>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="https://github.com/SNAT95" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/samuel-tettey-bsc-cc-isc2-99b86018b" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com/samuel_tettey" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Samuel Nii Ayi Tettey. All rights reserved. | Built with <i class="fas fa-heart" style="color: #00D4FF;"></i> in Accra, Ghana</p>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script>
+        window.addEventListener('load', function() {
+            const loader = document.querySelector('.loader');
+            if (loader) {
+                loader.classList.add('hidden');
+                setTimeout(() => loader.remove(), 500);
+            }
+        });
+    </script>
+</body>
+</html>

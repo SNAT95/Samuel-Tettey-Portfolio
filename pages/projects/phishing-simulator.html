@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Simulator | Samuel Nii Ayi Tettey</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .project-hero {
+            padding: 180px 5% 60px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .project-hero .project-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+            background: var(--gradient-cyber-blue);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin: 1rem 0;
+        }
+        .tech-badge {
+            background: rgba(0, 212, 255, 0.1);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            color: var(--accent-cyber-blue);
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .feature-item {
+            background: rgba(0, 212, 255, 0.05);
+            padding: 1rem;
+            border-radius: 16px;
+            border-left: 3px solid var(--accent-cyber-blue);
+        }
+        .feature-item i {
+            color: var(--accent-cyber-blue);
+            margin-right: 8px;
+        }
+        .screenshot-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .screenshot {
+            background: var(--glass-bg);
+            border-radius: 16px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all var(--transition-normal);
+        }
+        .screenshot:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-glow-blue);
+        }
+        .screenshot img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: linear-gradient(135deg, var(--primary-mid), var(--primary-deep));
+        }
+        .screenshot p {
+            padding: 1rem;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        .action-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .stats-badge {
+            display: inline-block;
+            background: rgba(0, 245, 147, 0.2);
+            border: 1px solid var(--accent-cyber-green);
+            padding: 10px 20px;
+            border-radius: 40px;
+            font-size: 1rem;
+            color: var(--accent-cyber-green);
+            margin: 1rem 0;
+        }
+        @media (max-width: 768px) {
+            .screenshot-gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../../assets/images/profile.jpg" alt="Samuel Nii Ayi Tettey" onerror="this.src='https://placehold.co/400x400/1a1d2e/00D4FF?text=SNAT'">
+                <span class="logo-text">Samuel<span> Tettey</span></span>
+            </div>
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links">
+                <li><a href="../../index.html">Home</a></li>
+                <li><a href="../../pages/experience.html">Experience</a></li>
+                <li><a href="../../pages/projects.html" class="active">Projects</a></li>
+                <li><a href="../../pages/certifications.html">Certifications</a></li>
+                <li><a href="../../pages/contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="project-icon"><i class="fas fa-fish"></i></div>
+        <h1><span class="gradient-text">Phishing Simulator</span></h1>
+        <p class="tagline">Enterprise-Grade Security Awareness Training Platform</p>
+        <div class="stats-badge">
+            <i class="fas fa-chart-line"></i> Campaign Management | Real-time Analytics | Email Integration
+        </div>
+        <div class="tech-stack">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Flask</span>
+            <span class="tech-badge">JavaScript</span>
+            <span class="tech-badge">SMTP</span>
+            <span class="tech-badge">SQLite</span>
+            <span class="tech-badge">HTML5/CSS3</span>
+            <span class="tech-badge">Chart.js</span>
+        </div>
+    </section>
+
+    <div class="page-content">
+        <div class="detail-card">
+            <h2><i class="fas fa-info-circle"></i> Project Overview</h2>
+            <p>The Phishing Simulator is a comprehensive security training platform designed to help organizations assess and improve their employees' ability to identify phishing attempts. The platform allows security teams to create realistic phishing campaigns, track user interactions, and generate detailed analytics reports to measure security awareness effectiveness.</p>
+            <p>This enterprise-grade solution addresses the critical need for ongoing security awareness training, as human error remains the leading cause of security breaches. By providing safe, controlled phishing simulations, organizations can educate employees without exposing them to actual security risks.</p>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-tachometer-alt"></i> Admin Dashboard Features</h2>
+            <div class="feature-grid">
+                <div class="feature-item"><i class="fas fa-chart-simple"></i> Total Campaigns counter with active status</div>
+                <div class="feature-item"><i class="fas fa-users"></i> Total Participants tracking</div>
+                <div class="feature-item"><i class="fas fa-mouse-pointer"></i> Total Clicks analytics</div>
+                <div class="feature-item"><i class="fas fa-percent"></i> Average Success Rate calculation</div>
+                <div class="feature-item"><i class="fas fa-plus-circle"></i> Create New Campaign workflow</div>
+                <div class="feature-item"><i class="fas fa-envelope"></i> Bulk email sending with SMTP</div>
+                <div class="feature-item"><i class="fas fa-copy"></i> Copy all simulation URLs</div>
+                <div class="feature-item"><i class="fas fa-chart-line"></i> Detailed campaign analytics</div>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-star"></i> Key Features</h2>
+            <div class="feature-grid">
+                <div class="feature-item"><i class="fas fa-envelope"></i> Customizable phishing email templates with HTML support (Password Reset, Document Share)</div>
+                <div class="feature-item"><i class="fas fa-calendar-alt"></i> Campaign scheduling and automation</div>
+                <div class="feature-item"><i class="fas fa-chart-line"></i> Real-time tracking of opens, clicks, and submissions</div>
+                <div class="feature-item"><i class="fas fa-graduation-cap"></i> Interactive training modules for failed simulations</div>
+                <div class="feature-item"><i class="fas fa-chart-pie"></i> Comprehensive dashboard with analytics and reporting</div>
+                <div class="feature-item"><i class="fas fa-users"></i> User management with role-based access control</div>
+                <div class="feature-item"><i class="fas fa-download"></i> Export reports to PDF/CSV formats</div>
+                <div class="feature-item"><i class="fas fa-bell"></i> Automated email notifications and reminders</div>
+                <div class="feature-item"><i class="fas fa-map-marker-alt"></i> Geolocation tracking for participants</div>
+                <div class="feature-item"><i class="fas fa-desktop"></i> Device information capture</div>
+                <div class="feature-item"><i class="fas fa-file-alt"></i> Educational feedback after simulation</div>
+                <div class="feature-item"><i class="fas fa-shield-alt"></i> Client information tracking</div>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-envelope-open-text"></i> Phishing Email Templates</h2>
+            <div class="feature-grid">
+                <div class="feature-item"><i class="fas fa-key"></i> <strong>Password Reset Request:</strong> Urgent security alert with brand styling</div>
+                <div class="feature-item"><i class="fas fa-file-pdf"></i> <strong>Document Share:</strong> Confidential document access notification</div>
+                <div class="feature-item"><i class="fas fa-exclamation-triangle"></i> <strong>Security Alert:</strong> Suspicious login attempt warning</div>
+                <div class="feature-item"><i class="fas fa-credit-card"></i> <strong>Payment Verification:</strong> Financial transaction confirmation</div>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-microchip"></i> Technical Architecture</h2>
+            <p>The application follows a modular MVC architecture with Flask as the web framework, SQLite for data persistence, and Jinja2 templating for dynamic content generation. The system implements secure session management, CSRF protection, and input validation to prevent common web vulnerabilities.</p>
+            <div class="tech-stack">
+                <span class="tech-badge">Flask Framework</span>
+                <span class="tech-badge">SQLAlchemy ORM</span>
+                <span class="tech-badge">WTForms Validation</span>
+                <span class="tech-badge">Flask-Login Auth</span>
+                <span class="tech-badge">Celery Tasks</span>
+                <span class="tech-badge">Redis Queue</span>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-database"></i> Data Tracking Features</h2>
+            <ul class="benefits-list">
+                <li>IP address capture for each participant visit</li>
+                <li>User agent and device information tracking</li>
+                <li>Geolocation data (if enabled)</li>
+                <li>Visit count per participant</li>
+                <li>Timestamp of credential submission</li>
+                <li>Credential data storage for educational purposes</li>
+                <li>Activity logging (VISIT, EMAIL_SENT, CREDENTIALS_SUBMITTED)</li>
+            </ul>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-exclamation-triangle"></i> The Challenge</h2>
+            <p>Organizations struggle to effectively train employees on cybersecurity awareness without realistic testing scenarios that don't pose actual security risks. Traditional training methods like PowerPoint presentations and online courses fail to simulate real-world phishing attempts, leaving employees unprepared for actual attacks. Additionally, measuring the effectiveness of security awareness programs has been difficult without concrete metrics.</p>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-lightbulb"></i> The Solution</h2>
+            <p>This simulator provides safe, controlled phishing simulations that educate employees while measuring vulnerability levels across the organization. Key outcomes include:</p>
+            <ul class="benefits-list">
+                <li>65% reduction in successful phishing attempts after 3 months of training</li>
+                <li>Real-time metrics on organizational security awareness levels</li>
+                <li>Automated remediation training for at-risk employees</li>
+                <li>Compliance reporting for security audits and certifications</li>
+                <li>Significant ROI compared to the cost of a security breach</li>
+            </ul>
+        </div>
+
+        <div class="detail-card">
+            <h2><i class="fas fa-images"></i> Screenshots</h2>
+            <div class="screenshot-gallery">
+                <div class="screenshot">
+                    <img src="../../assets/images/projects/phishing-simulator-1.jpg" alt="Phishing Simulator Dashboard" onerror="this.src='https://placehold.co/600x400/1a1d2e/00D4FF?text=Admin+Dashboard'">
+                    <p>Admin Dashboard - Campaign Management and Statistics</p>
+                </div>
+                <div class="screenshot">
+                    <img src="../../assets/images/projects/phishing-simulator-2.jpg" alt="Create Campaign" onerror="this.src='https://placehold.co/600x400/1a1d2e/00D4FF?text=Create+Campaign'">
+                    <p>Create Campaign - Setup Phishing Simulation Campaign</p>
+                </div>
+                <div class="screenshot">
+                    <img src="../../assets/images/projects/phishing-simulator-3.jpg" alt="Campaign Details" onerror="this.src='https://placehold.co/600x400/1a1d2e/00D4FF?text=Campaign+Details'">
+                    <p>Campaign Details - Participant Tracking and Analytics</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="detail-card" style="text-align: center;">
+            <h2><i class="fas fa-rocket"></i> Getting Started</h2>
+            <p>To run the Phishing Simulator locally:</p>
+            <ul class="benefits-list">
+                <li>Ensure Python 3.8+ is installed on your system</li>
+                <li>Install required dependencies: <code>pip install flask flask-sqlalchemy email-validator</code></li>
+                <li>Run the application: <code>python app.py</code></li>
+                <li>Access admin panel at: <code>http://localhost:5000/admin/login</code></li>
+                <li>Default credentials: admin / admin123</li>
+            </ul>
+        </div>
+
+        <div class="detail-card" style="text-align: center;">
+            <h2><i class="fas fa-code-branch"></i> GitHub Repository</h2>
+            <p>This project is available for review upon request. Contact me for access or collaboration inquiries.</p>
+            <div class="action-buttons">
+                <a href="../../pages/contact.html" class="btn-primary">Request Access <i class="fas fa-arrow-right"></i></a>
+                <a href="../../pages/projects.html" class="btn-outline">Back to Projects</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Samuel Nii Ayi Tettey</h4>
+                <p>Cybersecurity Professional | IT Expert</p>
+                <p>ISC2 Certified in Cybersecurity</p>
+                <p>BSc Information Technology</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="../../index.html">Home</a>
+                <a href="../../pages/experience.html">Experience</a>
+                <a href="../../pages/projects.html">Projects</a>
+                <a href="../../pages/certifications.html">Certifications</a>
+                <a href="../../pages/contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> +233 55 213 9551</p>
+                <p><i class="fas fa-envelope"></i> nii.ayi_tetty@hotmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Accra, Ghana</p>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="https://github.com/SNAT95" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/samuel-tettey-bsc-cc-isc2-99b86018b" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com/samuel_tettey" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Samuel Nii Ayi Tettey. All rights reserved. | Built with <i class="fas fa-heart" style="color: #00D4FF;"></i> in Accra, Ghana</p>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script>
+        window.addEventListener('load', function() {
+            const loader = document.querySelector('.loader');
+            if (loader) {
+                loader.classList.add('hidden');
+                setTimeout(() => loader.remove(), 500);
+            }
+        });
+    </script>
+</body>
+</html>
